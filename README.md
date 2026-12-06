@@ -23,19 +23,6 @@
 
 Python · Streamlit · Pandas · Plotly · SQLite
 
-## 🚀 Menjalankan Aplikasi
-
-Pastikan Python sudah terpasang, lalu jalankan perintah berikut dari folder proyek:
-
-```bash
-python -m venv .venv
-```
-
-Aktifkan virtual environment:
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
 
 Pasang dependensi dan jalankan aplikasi:
 
@@ -46,7 +33,7 @@ streamlit run app.py
 
 ## 🤖 Pengaturan AI (Opsional)
 
-Fitur rekomendasi AI memerlukan Google API key. Atur key dengan aman melalui environment variable `GOOGLE_API_KEY` atau Streamlit Secrets. **Jangan unggah API key atau file `.streamlit/secrets.toml` ke GitHub.**
+Fitur rekomendasi AI memerlukan Google API key. Atur key dengan aman melalui environment variable `GOOGLE_API_KEY` atau Streamlit Secrets.
 
 ## 👥 Kelompok 3
 
@@ -56,4 +43,4 @@ Fitur rekomendasi AI memerlukan Google API key. Atur key dengan aman melalui env
 
 ---
 
-Dibuat sebagai proyek **Praktikum Algoritma dan Struktur Data**.
+Dibuat sebagai proyek akhir **Praktikum Algoritma dan Struktur Data**.
